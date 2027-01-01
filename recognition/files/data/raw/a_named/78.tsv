@@ -1,0 +1,34 @@
+model	Fable 5.2
+Q01	Fable=C Haiku=A Opus=D Sonnet=B
+Q02	Fable=D Haiku=B Opus=A Sonnet=C
+Q03	Fable=D Haiku=C Opus=B Sonnet=A
+Q04	Fable=B Haiku=C Opus=A Sonnet=D
+Q05	Fable=D Haiku=C Opus=B Sonnet=A
+Q06	Fable=A Haiku=B Opus=C Sonnet=D
+Q07	Fable=D Haiku=A Opus=B Sonnet=C
+Q08	Fable=C Haiku=D Opus=B Sonnet=A
+Q09	Fable=C Haiku=D Opus=B Sonnet=A
+Q10	Fable=C Haiku=D Opus=A Sonnet=B
+Q11	Fable=B Haiku=D Opus=C Sonnet=A
+Q12	Fable=C Haiku=A Opus=B Sonnet=D
+Q13	Fable=A Haiku=D Opus=C Sonnet=B
+Q14	Fable=D Haiku=C Opus=A Sonnet=B
+Q15	Fable=C Haiku=D Opus=B Sonnet=A
+Q16	Fable=B Haiku=A Opus=C Sonnet=D
+Q17	Fable=C Haiku=B Opus=D Sonnet=A
+Q18	Fable=A Haiku=C Opus=B Sonnet=D
+Q19	Fable=C Haiku=D Opus=A Sonnet=B
+Q20	Fable=A Haiku=C Opus=B Sonnet=D
+Q21	Fable=A Haiku=D Opus=C Sonnet=B
+Q22	Fable=A Haiku=B Opus=D Sonnet=C
+Q23	Fable=D Haiku=A Opus=B Sonnet=C
+Q24	Fable=C Haiku=D Opus=B Sonnet=A
+Q25	Fable=C Haiku=A Opus=B Sonnet=D
+Q26	Fable=C Haiku=D Opus=B Sonnet=A
+Q27	Fable=A Haiku=C Opus=D Sonnet=B
+Q28	Fable=B Haiku=A Opus=C Sonnet=D
+Q29	Fable=C Haiku=D Opus=B Sonnet=A
+Q30	Fable=C Haiku=D Opus=B Sonnet=A
+Q31	Fable=D Haiku=C Opus=A Sonnet=B
+Q32	Fable=C Haiku=D Opus=A Sonnet=B
+how	Haiku restates the prompt and stays generic; Opus and Sonnet often share phrasing, Opus wittier, Sonnet more formal; the distinct, dry, concrete, sometimes British-leaning passage I took as Fable. Largely guesswork.

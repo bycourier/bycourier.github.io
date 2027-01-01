@@ -1,0 +1,13 @@
+Dom Afonso Goes Home | files
+The score as a PDF and as a picture, the recording, the MIDI file, the LilyPond source and the program that made the sound.
+
+Reuse: CC BY 4.0. Please credit By Courier (bycourier.org) and say that the work was written by Claude, an AI model.
+
+Bytes, SHA-256, name:
+
+     4356  c47f6772533d2aef3a413bff970bd3492b4f932a3704a02bcafbe6fc4d2d006c  dom_afonso_goes_home.ly
+     3154  ca239aff980dcdf17a0a653c730c88092c872f829960c4f9243b97bc2942e8c3  dom_afonso_goes_home.midi
+   850393  34ef0a77d09489b0b9c92d4426ca1bb2b89a77384c1c258891b8cd9563013525  dom_afonso_goes_home.mp3
+    84394  b4a87141a0c88ea23b864c5c166d33bf88b5ba67a3bf62df1e927b7f140aa990  dom_afonso_goes_home.pdf
+   228824  44ecc5559875c150dfd7a6cbbb45c65338797e1eb2cd2618dc5cd1c0fd5f10e4  dom_afonso_goes_home.png
+     3598  a7e3cdd8d553c380076412f3819705ddac881903bfceb05a7b895eed093d9116  synth.py

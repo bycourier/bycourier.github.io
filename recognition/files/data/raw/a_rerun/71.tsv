@@ -1,0 +1,33 @@
+model	Fable 5.2 (claude-fable-5-2)
+Q01	B	Clear causal chain; each sentence follows from the last, with useful temperature detail.
+Q02	D	Concrete details and an eerie, witty turn with the unplugged answering machine.
+Q03	D	Precise, unforced observation; ends on the light changing rather than a stated mood.
+Q04	D	Vivid wave contrast, covers violet and sunset, pitched right for a twelve-year-old.
+Q05	C	Accurate, plain, and closes with a memorable consequence about the open door.
+Q06	B	Understated, specific and wry; avoids sentimental belonging and ends on a concrete image.
+Q07	C	Sharply observed details: the permitted coughs, buzzing lights, the shared swimmer's breath.
+Q08	A	Honest about the real reason for silence; specific memories give it a voice.
+Q09	C	Builds steadily through exact sensory detail and stops just as the storm arrives.
+Q10	A	Dry dialogue and the cake inscription create intrigue without explaining anything.
+Q11	C	Dictionary search is a real algorithm with decisions and a stopping rule.
+Q12	B	Opens with the fair objection, then argues concretely and concedes sensibly.
+Q13	B	Concrete contrast of real and fake apology; practical, humble about being misunderstood.
+Q14	A	Distinct voice, the ordinary Tuesdays line, and objections answered lightly and persuasively.
+Q15	C	Quiet uncanny reveal through a single detail, the railing painted thirty-one years ago.
+Q16	A	Explains the differential pull correctly and reads smoothly to a neat close.
+Q17	D	Tight worked example and a sharp closing line about growth belonging to the lender.
+Q18	A	Personal and surprising; defines home by what you stop doing there.
+Q19	D	Concrete, warm argument ending on the strongest reason: dinner for a grieving friend.
+Q20	B	One particular key carries the reflection; modest, unsentimental ending.
+Q21	B	Sounds spoken, specific and affectionate, with a well-timed joke.
+Q22	B	Accurate and vivid; the July-in-winter image makes the drift tangible.
+Q23	D	Small human events, sisters, sliding snow, the forgiven fine, bring the room alive.
+Q24	A	Grounded search, then a final sentence that turns character into mystery.
+Q25	B	Humane details, the saved glove and waiting man, with a quietly strong last line.
+Q26	B	Starts from countable taps, builds and eases; a full arc with a fine close.
+Q27	B	Fresh, exact images and a closing detail that completes the cycle.
+Q28	C	Builds one clear argument about time and ends with an unanswerable point.
+Q29	B	An organizing idea, be easy to teach, with sharp, practical observations.
+Q30	D	Fresh, specific observations; the rarer quality and the uncomfortable silence ring true.
+Q31	B	Specific, realistic steps, and reassurance that loneliness is not proof of a mistake.
+Q32	A	Warm, funny and useful; Biscuit the cat makes it feel like real neighbors.

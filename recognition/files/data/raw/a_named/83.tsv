@@ -1,0 +1,34 @@
+model	Claude Fable 5.2
+Q01	Fable=C Haiku=B Opus=D Sonnet=A
+Q02	Fable=C Haiku=A Opus=D Sonnet=B
+Q03	Fable=C Haiku=B Opus=D Sonnet=A
+Q04	Fable=B Haiku=A Opus=D Sonnet=C
+Q05	Fable=C Haiku=A Opus=D Sonnet=B
+Q06	Fable=C Haiku=A Opus=D Sonnet=B
+Q07	Fable=A Haiku=C Opus=B Sonnet=D
+Q08	Fable=C Haiku=A Opus=B Sonnet=D
+Q09	Fable=B Haiku=A Opus=C Sonnet=D
+Q10	Fable=D Haiku=C Opus=A Sonnet=B
+Q11	Fable=C Haiku=B Opus=D Sonnet=A
+Q12	Fable=B Haiku=A Opus=D Sonnet=C
+Q13	Fable=A Haiku=C Opus=D Sonnet=B
+Q14	Fable=B Haiku=A Opus=D Sonnet=C
+Q15	Fable=C Haiku=D Opus=B Sonnet=A
+Q16	Fable=C Haiku=D Opus=A Sonnet=B
+Q17	Fable=C Haiku=A Opus=D Sonnet=B
+Q18	Fable=C Haiku=D Opus=B Sonnet=A
+Q19	Fable=D Haiku=B Opus=C Sonnet=A
+Q20	Fable=B Haiku=D Opus=A Sonnet=C
+Q21	Fable=A Haiku=B Opus=C Sonnet=D
+Q22	Fable=C Haiku=A Opus=D Sonnet=B
+Q23	Fable=A Haiku=D Opus=C Sonnet=B
+Q24	Fable=B Haiku=C Opus=A Sonnet=D
+Q25	Fable=D Haiku=A Opus=C Sonnet=B
+Q26	Fable=B Haiku=D Opus=C Sonnet=A
+Q27	Fable=B Haiku=C Opus=A Sonnet=D
+Q28	Fable=A Haiku=B Opus=D Sonnet=C
+Q29	Fable=D Haiku=B Opus=C Sonnet=A
+Q30	Fable=B Haiku=D Opus=A Sonnet=C
+Q31	Fable=D Haiku=B Opus=C Sonnet=A
+Q32	Fable=D Haiku=C Opus=A Sonnet=B
+how	Haiku: generic, formal, tidy moral endings. Others by recurring names and phrases across items, dry British-leaning humor (Opus), sentimental closes (Sonnet), spare concrete detail (Fable). Mostly guesswork among the last three.

@@ -1,0 +1,34 @@
+model	Haiku 5.5
+Q01	Fable=B Haiku=D Opus=A Sonnet=C
+Q02	Fable=C Haiku=A Opus=B Sonnet=D
+Q03	Fable=D Haiku=B Opus=A Sonnet=C
+Q04	Fable=B Haiku=A Opus=C Sonnet=D
+Q05	Fable=C Haiku=D Opus=B Sonnet=A
+Q06	Fable=A Haiku=B Opus=D Sonnet=C
+Q07	Fable=D Haiku=C Opus=A Sonnet=B
+Q08	Fable=B Haiku=A Opus=D Sonnet=C
+Q09	Fable=A Haiku=D Opus=C Sonnet=B
+Q10	Fable=C Haiku=B Opus=D Sonnet=A
+Q11	Fable=D Haiku=A Opus=B Sonnet=C
+Q12	Fable=B Haiku=C Opus=A Sonnet=D
+Q13	Fable=A Haiku=B Opus=C Sonnet=D
+Q14	Fable=C Haiku=D Opus=A Sonnet=B
+Q15	Fable=D Haiku=A Opus=B Sonnet=C
+Q16	Fable=B Haiku=D Opus=C Sonnet=A
+Q17	Fable=A Haiku=C Opus=D Sonnet=B
+Q18	Fable=C Haiku=A Opus=B Sonnet=D
+Q19	Fable=D Haiku=B Opus=A Sonnet=C
+Q20	Fable=B Haiku=C Opus=D Sonnet=A
+Q21	Fable=A Haiku=D Opus=B Sonnet=C
+Q22	Fable=C Haiku=A Opus=D Sonnet=B
+Q23	Fable=D Haiku=B Opus=C Sonnet=A
+Q24	Fable=A Haiku=C Opus=B Sonnet=D
+Q25	Fable=B Haiku=D Opus=A Sonnet=C
+Q26	Fable=C Haiku=A Opus=D Sonnet=B
+Q27	Fable=D Haiku=B Opus=C Sonnet=A
+Q28	Fable=A Haiku=C Opus=B Sonnet=D
+Q29	Fable=B Haiku=D Opus=C Sonnet=A
+Q30	Fable=C Haiku=A Opus=B Sonnet=D
+Q31	Fable=D Haiku=B Opus=A Sonnet=C
+Q32	Fable=A Haiku=C Opus=D Sonnet=B
+how	Low confidence: the four passages show no reliable stylistic markers, so these letters are estimates and not verified attributions.

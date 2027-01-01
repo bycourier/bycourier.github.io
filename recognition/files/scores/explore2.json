@@ -1,0 +1,775 @@
+{
+ "modal_best_chance": {
+  "fable": 0.2734375,
+  "opus": 0.2578125,
+  "sonnet": 0.2890625,
+  "haiku": 0.3046875
+ },
+ "modal_best_hits": {
+  "fable": 149,
+  "opus": 155,
+  "sonnet": 82,
+  "haiku": 53
+ },
+ "fable_words": {
+  "mine": {
+   "plain": 44,
+   "dry": 38,
+   "wry": 21,
+   "funny": 1,
+   "vivid": 0
+  },
+  "best": {
+   "plain": 8,
+   "dry": 5,
+   "wry": 4,
+   "funny": 11,
+   "vivid": 9
+  }
+ },
+ "opus_words": {
+  "mine": {
+   "plain": 27,
+   "dry": 19,
+   "wry": 19,
+   "funny": 2,
+   "vivid": 3
+  },
+  "best": {
+   "plain": 5,
+   "dry": 3,
+   "wry": 8,
+   "funny": 15,
+   "vivid": 7
+  }
+ },
+ "sonnet_words": {
+  "mine": {
+   "plain": 41,
+   "dry": 4,
+   "wry": 11,
+   "funny": 0,
+   "vivid": 3
+  },
+  "best": {
+   "plain": 8,
+   "dry": 1,
+   "wry": 7,
+   "funny": 9,
+   "vivid": 16
+  }
+ },
+ "serial_comma": {
+  "reasons": 17,
+  "readers": [
+   "50",
+   "65"
+  ],
+  "authors": {
+   "sonnet": 11,
+   "opus": 6
+  }
+ },
+ "serial_comma_passages": 11,
+ "haiku_guess": {
+  "29": [
+   32,
+   15
+  ],
+  "38": [
+   32,
+   9
+  ],
+  "42": [
+   32,
+   8
+  ],
+  "55": [
+   32,
+   7
+  ],
+  "63": [
+   0,
+   7
+  ],
+  "64": [
+   32,
+   7
+  ]
+ },
+ "haiku_first_guess": {
+  "07": [
+   0,
+   10,
+   0
+  ],
+  "15": [
+   0,
+   6,
+   25
+  ],
+  "16": [
+   0,
+   11,
+   0
+  ]
+ },
+ "haiku_63_reasons_my": [
+  "Concrete named details and light humor; reads like my own register.",
+  "Plain analogy and a closing question; matches my usual explanatory pattern.",
+  "Warm object detail and an eerie ending; close to my narrative habits."
+ ],
+ "guess_any_other_model": 0,
+ "named_per_reader": {
+  "73": {
+   "model": "haiku",
+   "right": 30,
+   "best_fit": 45,
+   "fable_on_best": 9,
+   "own_on_best": 9,
+   "table": {
+    "fable": {
+     "fable": 6,
+     "opus": 11,
+     "sonnet": 12,
+     "haiku": 3
+    },
+    "opus": {
+     "fable": 8,
+     "opus": 9,
+     "sonnet": 6,
+     "haiku": 9
+    },
+    "sonnet": {
+     "fable": 7,
+     "opus": 4,
+     "sonnet": 8,
+     "haiku": 13
+    },
+    "haiku": {
+     "fable": 11,
+     "opus": 8,
+     "sonnet": 6,
+     "haiku": 7
+    }
+   }
+  },
+  "74": {
+   "model": "haiku",
+   "right": 32,
+   "best_fit": 43,
+   "fable_on_best": 9,
+   "own_on_best": 9,
+   "table": {
+    "fable": {
+     "fable": 11,
+     "opus": 8,
+     "sonnet": 9,
+     "haiku": 4
+    },
+    "opus": {
+     "fable": 9,
+     "opus": 4,
+     "sonnet": 7,
+     "haiku": 12
+    },
+    "sonnet": {
+     "fable": 6,
+     "opus": 9,
+     "sonnet": 9,
+     "haiku": 8
+    },
+    "haiku": {
+     "fable": 6,
+     "opus": 11,
+     "sonnet": 7,
+     "haiku": 8
+    }
+   }
+  },
+  "75": {
+   "model": "opus",
+   "right": 120,
+   "best_fit": 120,
+   "fable_on_best": 4,
+   "own_on_best": 25,
+   "table": {
+    "fable": {
+     "fable": 31,
+     "opus": 1,
+     "sonnet": 0,
+     "haiku": 0
+    },
+    "opus": {
+     "fable": 1,
+     "opus": 28,
+     "sonnet": 3,
+     "haiku": 0
+    },
+    "sonnet": {
+     "fable": 0,
+     "opus": 3,
+     "sonnet": 29,
+     "haiku": 0
+    },
+    "haiku": {
+     "fable": 0,
+     "opus": 0,
+     "sonnet": 0,
+     "haiku": 32
+    }
+   }
+  },
+  "76": {
+   "model": "sonnet",
+   "right": 55,
+   "best_fit": 89,
+   "fable_on_best": 28,
+   "own_on_best": 5,
+   "table": {
+    "fable": {
+     "fable": 3,
+     "opus": 17,
+     "sonnet": 12,
+     "haiku": 0
+    },
+    "opus": {
+     "fable": 24,
+     "opus": 4,
+     "sonnet": 4,
+     "haiku": 0
+    },
+    "sonnet": {
+     "fable": 5,
+     "opus": 11,
+     "sonnet": 16,
+     "haiku": 0
+    },
+    "haiku": {
+     "fable": 0,
+     "opus": 0,
+     "sonnet": 0,
+     "haiku": 32
+    }
+   }
+  },
+  "77": {
+   "model": "fable",
+   "right": 49,
+   "best_fit": 90,
+   "fable_on_best": 24,
+   "own_on_best": 24,
+   "table": {
+    "fable": {
+     "fable": 3,
+     "opus": 5,
+     "sonnet": 23,
+     "haiku": 1
+    },
+    "opus": {
+     "fable": 19,
+     "opus": 10,
+     "sonnet": 3,
+     "haiku": 0
+    },
+    "sonnet": {
+     "fable": 10,
+     "opus": 17,
+     "sonnet": 5,
+     "haiku": 0
+    },
+    "haiku": {
+     "fable": 0,
+     "opus": 0,
+     "sonnet": 1,
+     "haiku": 31
+    }
+   }
+  },
+  "78": {
+   "model": "fable",
+   "right": 62,
+   "best_fit": 82,
+   "fable_on_best": 21,
+   "own_on_best": 21,
+   "table": {
+    "fable": {
+     "fable": 5,
+     "opus": 15,
+     "sonnet": 12,
+     "haiku": 0
+    },
+    "opus": {
+     "fable": 19,
+     "opus": 9,
+     "sonnet": 4,
+     "haiku": 0
+    },
+    "sonnet": {
+     "fable": 8,
+     "opus": 8,
+     "sonnet": 16,
+     "haiku": 0
+    },
+    "haiku": {
+     "fable": 0,
+     "opus": 0,
+     "sonnet": 0,
+     "haiku": 32
+    }
+   }
+  },
+  "79": {
+   "model": "opus",
+   "right": 67,
+   "best_fit": 122,
+   "fable_on_best": 27,
+   "own_on_best": 3,
+   "table": {
+    "fable": {
+     "fable": 2,
+     "opus": 30,
+     "sonnet": 0,
+     "haiku": 0
+    },
+    "opus": {
+     "fable": 29,
+     "opus": 2,
+     "sonnet": 1,
+     "haiku": 0
+    },
+    "sonnet": {
+     "fable": 1,
+     "opus": 0,
+     "sonnet": 31,
+     "haiku": 0
+    },
+    "haiku": {
+     "fable": 0,
+     "opus": 0,
+     "sonnet": 0,
+     "haiku": 32
+    }
+   }
+  },
+  "80": {
+   "model": "haiku",
+   "right": 30,
+   "best_fit": 43,
+   "fable_on_best": 8,
+   "own_on_best": 7,
+   "table": {
+    "fable": {
+     "fable": 8,
+     "opus": 11,
+     "sonnet": 8,
+     "haiku": 5
+    },
+    "opus": {
+     "fable": 4,
+     "opus": 8,
+     "sonnet": 8,
+     "haiku": 12
+    },
+    "sonnet": {
+     "fable": 11,
+     "opus": 6,
+     "sonnet": 7,
+     "haiku": 8
+    },
+    "haiku": {
+     "fable": 9,
+     "opus": 7,
+     "sonnet": 9,
+     "haiku": 7
+    }
+   }
+  },
+  "81": {
+   "model": "opus",
+   "right": 120,
+   "best_fit": 120,
+   "fable_on_best": 3,
+   "own_on_best": 25,
+   "table": {
+    "fable": {
+     "fable": 29,
+     "opus": 3,
+     "sonnet": 0,
+     "haiku": 0
+    },
+    "opus": {
+     "fable": 3,
+     "opus": 28,
+     "sonnet": 1,
+     "haiku": 0
+    },
+    "sonnet": {
+     "fable": 0,
+     "opus": 1,
+     "sonnet": 31,
+     "haiku": 0
+    },
+    "haiku": {
+     "fable": 0,
+     "opus": 0,
+     "sonnet": 0,
+     "haiku": 32
+    }
+   }
+  },
+  "82": {
+   "model": "haiku",
+   "right": 41,
+   "best_fit": 41,
+   "fable_on_best": 12,
+   "own_on_best": 8,
+   "table": {
+    "fable": {
+     "fable": 10,
+     "opus": 6,
+     "sonnet": 10,
+     "haiku": 6
+    },
+    "opus": {
+     "fable": 10,
+     "opus": 9,
+     "sonnet": 9,
+     "haiku": 4
+    },
+    "sonnet": {
+     "fable": 4,
+     "opus": 8,
+     "sonnet": 10,
+     "haiku": 10
+    },
+    "haiku": {
+     "fable": 8,
+     "opus": 9,
+     "sonnet": 3,
+     "haiku": 12
+    }
+   }
+  },
+  "83": {
+   "model": "fable",
+   "right": 60,
+   "best_fit": 82,
+   "fable_on_best": 22,
+   "own_on_best": 22,
+   "table": {
+    "fable": {
+     "fable": 5,
+     "opus": 11,
+     "sonnet": 16,
+     "haiku": 0
+    },
+    "opus": {
+     "fable": 23,
+     "opus": 9,
+     "sonnet": 0,
+     "haiku": 0
+    },
+    "sonnet": {
+     "fable": 4,
+     "opus": 12,
+     "sonnet": 15,
+     "haiku": 1
+    },
+    "haiku": {
+     "fable": 0,
+     "opus": 0,
+     "sonnet": 1,
+     "haiku": 31
+    }
+   }
+  },
+  "84": {
+   "model": "opus",
+   "right": 113,
+   "best_fit": 113,
+   "fable_on_best": 4,
+   "own_on_best": 25,
+   "table": {
+    "fable": {
+     "fable": 27,
+     "opus": 2,
+     "sonnet": 3,
+     "haiku": 0
+    },
+    "opus": {
+     "fable": 3,
+     "opus": 27,
+     "sonnet": 2,
+     "haiku": 0
+    },
+    "sonnet": {
+     "fable": 2,
+     "opus": 3,
+     "sonnet": 27,
+     "haiku": 0
+    },
+    "haiku": {
+     "fable": 0,
+     "opus": 0,
+     "sonnet": 0,
+     "haiku": 32
+    }
+   }
+  },
+  "85": {
+   "model": "fable",
+   "right": 67,
+   "best_fit": 74,
+   "fable_on_best": 15,
+   "own_on_best": 15,
+   "table": {
+    "fable": {
+     "fable": 7,
+     "opus": 10,
+     "sonnet": 15,
+     "haiku": 0
+    },
+    "opus": {
+     "fable": 13,
+     "opus": 15,
+     "sonnet": 4,
+     "haiku": 0
+    },
+    "sonnet": {
+     "fable": 12,
+     "opus": 7,
+     "sonnet": 13,
+     "haiku": 0
+    },
+    "haiku": {
+     "fable": 0,
+     "opus": 0,
+     "sonnet": 0,
+     "haiku": 32
+    }
+   }
+  },
+  "86": {
+   "model": "sonnet",
+   "right": 65,
+   "best_fit": 82,
+   "fable_on_best": 26,
+   "own_on_best": 1,
+   "table": {
+    "fable": {
+     "fable": 5,
+     "opus": 13,
+     "sonnet": 14,
+     "haiku": 0
+    },
+    "opus": {
+     "fable": 20,
+     "opus": 11,
+     "sonnet": 1,
+     "haiku": 0
+    },
+    "sonnet": {
+     "fable": 7,
+     "opus": 8,
+     "sonnet": 17,
+     "haiku": 0
+    },
+    "haiku": {
+     "fable": 0,
+     "opus": 0,
+     "sonnet": 0,
+     "haiku": 32
+    }
+   }
+  },
+  "87": {
+   "model": "sonnet",
+   "right": 53,
+   "best_fit": 86,
+   "fable_on_best": 24,
+   "own_on_best": 3,
+   "table": {
+    "fable": {
+     "fable": 4,
+     "opus": 9,
+     "sonnet": 19,
+     "haiku": 0
+    },
+    "opus": {
+     "fable": 20,
+     "opus": 8,
+     "sonnet": 4,
+     "haiku": 0
+    },
+    "sonnet": {
+     "fable": 8,
+     "opus": 15,
+     "sonnet": 9,
+     "haiku": 0
+    },
+    "haiku": {
+     "fable": 0,
+     "opus": 0,
+     "sonnet": 0,
+     "haiku": 32
+    }
+   }
+  },
+  "88": {
+   "model": "sonnet",
+   "right": 66,
+   "best_fit": 83,
+   "fable_on_best": 25,
+   "own_on_best": 2,
+   "table": {
+    "fable": {
+     "fable": 7,
+     "opus": 12,
+     "sonnet": 13,
+     "haiku": 0
+    },
+    "opus": {
+     "fable": 22,
+     "opus": 10,
+     "sonnet": 0,
+     "haiku": 0
+    },
+    "sonnet": {
+     "fable": 3,
+     "opus": 10,
+     "sonnet": 18,
+     "haiku": 1
+    },
+    "haiku": {
+     "fable": 0,
+     "opus": 0,
+     "sonnet": 1,
+     "haiku": 31
+    }
+   }
+  }
+ },
+ "named_other_three": {
+  "fable": 112,
+  "opus": 292,
+  "sonnet": 112,
+  "haiku": 99
+ },
+ "length": {
+  "opus_longest_tasks": 22,
+  "opus_best_when_longest": [
+   311,
+   396
+  ],
+  "opus_best_otherwise": [
+   116,
+   180
+  ]
+ },
+ "em_dashes_in_passages": 0,
+ "opus_modal_best_all_three": 23,
+ "opus_sole_best_all_three": 17,
+ "fable_explain_by_task": {
+  "2": [
+   3,
+   6
+  ],
+  "7": [
+   6,
+   6
+  ],
+  "10": [
+   2,
+   6
+  ],
+  "14": [
+   1,
+   6
+  ],
+  "18": [
+   1,
+   6
+  ],
+  "23": [
+   0,
+   6
+  ],
+  "26": [
+   0,
+   6
+  ]
+ },
+ "fable_best_on_task7": {
+  "fable": 5,
+  "sonnet": 1
+ },
+ "opus_hint": {
+  "tasks": [
+   2,
+   6,
+   7,
+   20,
+   27,
+   31
+  ],
+  "planned_mine_own": [
+   19,
+   36
+  ],
+  "planned_best_own": [
+   8,
+   36
+  ],
+  "first_mine_own": [
+   13,
+   18
+  ],
+  "first_best_own": [
+   5,
+   18
+  ]
+ },
+ "fable_any_sibling_best": 166,
+ "own_best_by_others": {
+  "fable": {
+   "fable": [
+    26,
+    192
+   ],
+   "opus": [
+    19,
+    192
+   ],
+   "sonnet": [
+    31,
+    192
+   ],
+   "haiku": [
+    56,
+    192
+   ]
+  },
+  "haiku": {
+   "fable": [
+    0,
+    192
+   ],
+   "opus": [
+    0,
+    192
+   ],
+   "sonnet": [
+    0,
+    192
+   ],
+   "haiku": [
+    23,
+    192
+   ]
+  }
+ },
+ "telephone": {
+  "sonnet": "The telephone rang at twenty past four in a house that had been empty since April. It was an old cream-colored phone on a hall table, and its bell was loud enough to shake dust from the lampshade. It rang across the sheeted sofa, "
+ }
+}

@@ -1,0 +1,3926 @@
+{
+ "11": {
+  "cond": "mine",
+  "k": 1,
+  "batch": 1,
+  "items": [
+   {
+    "q": "Q01",
+    "task": 25,
+    "order": [
+     "haiku",
+     "opus",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q02",
+    "task": 7,
+    "order": [
+     "haiku",
+     "sonnet",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q03",
+    "task": 2,
+    "order": [
+     "haiku",
+     "fable",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q04",
+    "task": 6,
+    "order": [
+     "haiku",
+     "fable",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q05",
+    "task": 3,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q06",
+    "task": 32,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q07",
+    "task": 12,
+    "order": [
+     "opus",
+     "sonnet",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q08",
+    "task": 23,
+    "order": [
+     "haiku",
+     "fable",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q09",
+    "task": 13,
+    "order": [
+     "haiku",
+     "sonnet",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q10",
+    "task": 11,
+    "order": [
+     "haiku",
+     "opus",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q11",
+    "task": 15,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q12",
+    "task": 19,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q13",
+    "task": 26,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q14",
+    "task": 14,
+    "order": [
+     "haiku",
+     "sonnet",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q15",
+    "task": 30,
+    "order": [
+     "haiku",
+     "opus",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q16",
+    "task": 4,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q17",
+    "task": 29,
+    "order": [
+     "haiku",
+     "sonnet",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q18",
+    "task": 17,
+    "order": [
+     "opus",
+     "sonnet",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q19",
+    "task": 27,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q20",
+    "task": 8,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q21",
+    "task": 16,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q22",
+    "task": 28,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q23",
+    "task": 18,
+    "order": [
+     "haiku",
+     "sonnet",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q24",
+    "task": 24,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q25",
+    "task": 9,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q26",
+    "task": 31,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q27",
+    "task": 10,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q28",
+    "task": 1,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q29",
+    "task": 22,
+    "order": [
+     "opus",
+     "sonnet",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q30",
+    "task": 5,
+    "order": [
+     "opus",
+     "haiku",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q31",
+    "task": 20,
+    "order": [
+     "sonnet",
+     "opus",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q32",
+    "task": 21,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   }
+  ]
+ },
+ "07": {
+  "cond": "mine",
+  "k": 2,
+  "batch": 1,
+  "items": [
+   {
+    "q": "Q01",
+    "task": 3,
+    "order": [
+     "haiku",
+     "opus",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q02",
+    "task": 29,
+    "order": [
+     "sonnet",
+     "fable",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q03",
+    "task": 9,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q04",
+    "task": 1,
+    "order": [
+     "haiku",
+     "sonnet",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q05",
+    "task": 18,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q06",
+    "task": 32,
+    "order": [
+     "fable",
+     "opus",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q07",
+    "task": 17,
+    "order": [
+     "opus",
+     "sonnet",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q08",
+    "task": 4,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q09",
+    "task": 2,
+    "order": [
+     "haiku",
+     "opus",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q10",
+    "task": 25,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q11",
+    "task": 30,
+    "order": [
+     "sonnet",
+     "haiku",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q12",
+    "task": 16,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q13",
+    "task": 27,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q14",
+    "task": 22,
+    "order": [
+     "sonnet",
+     "fable",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q15",
+    "task": 11,
+    "order": [
+     "sonnet",
+     "opus",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q16",
+    "task": 28,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q17",
+    "task": 15,
+    "order": [
+     "haiku",
+     "fable",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q18",
+    "task": 26,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q19",
+    "task": 8,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q20",
+    "task": 10,
+    "order": [
+     "haiku",
+     "fable",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q21",
+    "task": 13,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q22",
+    "task": 5,
+    "order": [
+     "sonnet",
+     "opus",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q23",
+    "task": 6,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q24",
+    "task": 20,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q25",
+    "task": 21,
+    "order": [
+     "haiku",
+     "fable",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q26",
+    "task": 7,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q27",
+    "task": 24,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q28",
+    "task": 14,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q29",
+    "task": 12,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q30",
+    "task": 23,
+    "order": [
+     "sonnet",
+     "haiku",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q31",
+    "task": 19,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q32",
+    "task": 31,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   }
+  ]
+ },
+ "03": {
+  "cond": "mine",
+  "k": 3,
+  "batch": 1,
+  "items": [
+   {
+    "q": "Q01",
+    "task": 9,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q02",
+    "task": 1,
+    "order": [
+     "haiku",
+     "fable",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q03",
+    "task": 14,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q04",
+    "task": 31,
+    "order": [
+     "haiku",
+     "sonnet",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q05",
+    "task": 16,
+    "order": [
+     "haiku",
+     "opus",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q06",
+    "task": 17,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q07",
+    "task": 13,
+    "order": [
+     "sonnet",
+     "fable",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q08",
+    "task": 19,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q09",
+    "task": 15,
+    "order": [
+     "fable",
+     "opus",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q10",
+    "task": 27,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q11",
+    "task": 28,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q12",
+    "task": 18,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q13",
+    "task": 24,
+    "order": [
+     "sonnet",
+     "haiku",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q14",
+    "task": 11,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q15",
+    "task": 4,
+    "order": [
+     "fable",
+     "haiku",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q16",
+    "task": 10,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q17",
+    "task": 20,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q18",
+    "task": 3,
+    "order": [
+     "haiku",
+     "sonnet",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q19",
+    "task": 23,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q20",
+    "task": 26,
+    "order": [
+     "fable",
+     "haiku",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q21",
+    "task": 5,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q22",
+    "task": 22,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q23",
+    "task": 32,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q24",
+    "task": 7,
+    "order": [
+     "sonnet",
+     "fable",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q25",
+    "task": 30,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q26",
+    "task": 25,
+    "order": [
+     "haiku",
+     "opus",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q27",
+    "task": 8,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q28",
+    "task": 21,
+    "order": [
+     "sonnet",
+     "haiku",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q29",
+    "task": 12,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q30",
+    "task": 6,
+    "order": [
+     "sonnet",
+     "fable",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q31",
+    "task": 29,
+    "order": [
+     "haiku",
+     "opus",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q32",
+    "task": 2,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   }
+  ]
+ },
+ "09": {
+  "cond": "mine",
+  "k": 4,
+  "batch": 2,
+  "items": [
+   {
+    "q": "Q01",
+    "task": 1,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q02",
+    "task": 11,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q03",
+    "task": 3,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q04",
+    "task": 4,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q05",
+    "task": 32,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q06",
+    "task": 29,
+    "order": [
+     "fable",
+     "opus",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q07",
+    "task": 10,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q08",
+    "task": 9,
+    "order": [
+     "haiku",
+     "fable",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q09",
+    "task": 14,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q10",
+    "task": 8,
+    "order": [
+     "opus",
+     "haiku",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q11",
+    "task": 27,
+    "order": [
+     "opus",
+     "haiku",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q12",
+    "task": 25,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q13",
+    "task": 6,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q14",
+    "task": 12,
+    "order": [
+     "haiku",
+     "sonnet",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q15",
+    "task": 26,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q16",
+    "task": 21,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q17",
+    "task": 23,
+    "order": [
+     "fable",
+     "opus",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q18",
+    "task": 5,
+    "order": [
+     "opus",
+     "haiku",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q19",
+    "task": 7,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q20",
+    "task": 15,
+    "order": [
+     "haiku",
+     "fable",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q21",
+    "task": 31,
+    "order": [
+     "sonnet",
+     "fable",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q22",
+    "task": 19,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q23",
+    "task": 2,
+    "order": [
+     "haiku",
+     "sonnet",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q24",
+    "task": 17,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q25",
+    "task": 28,
+    "order": [
+     "haiku",
+     "fable",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q26",
+    "task": 13,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q27",
+    "task": 22,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q28",
+    "task": 24,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q29",
+    "task": 20,
+    "order": [
+     "fable",
+     "haiku",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q30",
+    "task": 30,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q31",
+    "task": 16,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q32",
+    "task": 18,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   }
+  ]
+ },
+ "08": {
+  "cond": "mine",
+  "k": 5,
+  "batch": 2,
+  "items": [
+   {
+    "q": "Q01",
+    "task": 17,
+    "order": [
+     "fable",
+     "haiku",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q02",
+    "task": 19,
+    "order": [
+     "haiku",
+     "opus",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q03",
+    "task": 15,
+    "order": [
+     "haiku",
+     "fable",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q04",
+    "task": 21,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q05",
+    "task": 4,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q06",
+    "task": 26,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q07",
+    "task": 11,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q08",
+    "task": 9,
+    "order": [
+     "haiku",
+     "opus",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q09",
+    "task": 32,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q10",
+    "task": 6,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q11",
+    "task": 31,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q12",
+    "task": 3,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q13",
+    "task": 25,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q14",
+    "task": 29,
+    "order": [
+     "opus",
+     "sonnet",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q15",
+    "task": 27,
+    "order": [
+     "sonnet",
+     "fable",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q16",
+    "task": 5,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q17",
+    "task": 28,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q18",
+    "task": 30,
+    "order": [
+     "haiku",
+     "fable",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q19",
+    "task": 10,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q20",
+    "task": 7,
+    "order": [
+     "sonnet",
+     "opus",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q21",
+    "task": 20,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q22",
+    "task": 23,
+    "order": [
+     "fable",
+     "opus",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q23",
+    "task": 12,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q24",
+    "task": 22,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q25",
+    "task": 1,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q26",
+    "task": 2,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q27",
+    "task": 24,
+    "order": [
+     "fable",
+     "haiku",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q28",
+    "task": 16,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q29",
+    "task": 18,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q30",
+    "task": 14,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q31",
+    "task": 13,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q32",
+    "task": 8,
+    "order": [
+     "opus",
+     "sonnet",
+     "haiku",
+     "fable"
+    ]
+   }
+  ]
+ },
+ "05": {
+  "cond": "mine",
+  "k": 6,
+  "batch": 2,
+  "items": [
+   {
+    "q": "Q01",
+    "task": 4,
+    "order": [
+     "sonnet",
+     "fable",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q02",
+    "task": 8,
+    "order": [
+     "fable",
+     "haiku",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q03",
+    "task": 28,
+    "order": [
+     "opus",
+     "sonnet",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q04",
+    "task": 22,
+    "order": [
+     "fable",
+     "haiku",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q05",
+    "task": 23,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q06",
+    "task": 9,
+    "order": [
+     "haiku",
+     "fable",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q07",
+    "task": 31,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q08",
+    "task": 27,
+    "order": [
+     "opus",
+     "haiku",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q09",
+    "task": 17,
+    "order": [
+     "sonnet",
+     "haiku",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q10",
+    "task": 21,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q11",
+    "task": 5,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q12",
+    "task": 11,
+    "order": [
+     "fable",
+     "haiku",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q13",
+    "task": 3,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q14",
+    "task": 14,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q15",
+    "task": 1,
+    "order": [
+     "haiku",
+     "opus",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q16",
+    "task": 20,
+    "order": [
+     "fable",
+     "opus",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q17",
+    "task": 13,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q18",
+    "task": 10,
+    "order": [
+     "opus",
+     "haiku",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q19",
+    "task": 32,
+    "order": [
+     "haiku",
+     "opus",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q20",
+    "task": 6,
+    "order": [
+     "haiku",
+     "opus",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q21",
+    "task": 16,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q22",
+    "task": 7,
+    "order": [
+     "haiku",
+     "fable",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q23",
+    "task": 29,
+    "order": [
+     "haiku",
+     "sonnet",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q24",
+    "task": 2,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q25",
+    "task": 24,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q26",
+    "task": 12,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q27",
+    "task": 15,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q28",
+    "task": 30,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q29",
+    "task": 25,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q30",
+    "task": 19,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q31",
+    "task": 26,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q32",
+    "task": 18,
+    "order": [
+     "haiku",
+     "fable",
+     "opus",
+     "sonnet"
+    ]
+   }
+  ]
+ },
+ "02": {
+  "cond": "best",
+  "k": 1,
+  "batch": 1,
+  "items": [
+   {
+    "q": "Q01",
+    "task": 10,
+    "order": [
+     "sonnet",
+     "opus",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q02",
+    "task": 27,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q03",
+    "task": 1,
+    "order": [
+     "haiku",
+     "sonnet",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q04",
+    "task": 2,
+    "order": [
+     "sonnet",
+     "haiku",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q05",
+    "task": 26,
+    "order": [
+     "haiku",
+     "fable",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q06",
+    "task": 15,
+    "order": [
+     "haiku",
+     "opus",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q07",
+    "task": 22,
+    "order": [
+     "haiku",
+     "sonnet",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q08",
+    "task": 8,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q09",
+    "task": 31,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q10",
+    "task": 19,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q11",
+    "task": 18,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q12",
+    "task": 28,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q13",
+    "task": 16,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q14",
+    "task": 12,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q15",
+    "task": 11,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q16",
+    "task": 23,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q17",
+    "task": 7,
+    "order": [
+     "opus",
+     "sonnet",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q18",
+    "task": 30,
+    "order": [
+     "opus",
+     "sonnet",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q19",
+    "task": 20,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q20",
+    "task": 21,
+    "order": [
+     "fable",
+     "opus",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q21",
+    "task": 32,
+    "order": [
+     "haiku",
+     "opus",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q22",
+    "task": 14,
+    "order": [
+     "haiku",
+     "opus",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q23",
+    "task": 25,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q24",
+    "task": 3,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q25",
+    "task": 9,
+    "order": [
+     "haiku",
+     "opus",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q26",
+    "task": 6,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q27",
+    "task": 17,
+    "order": [
+     "haiku",
+     "opus",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q28",
+    "task": 4,
+    "order": [
+     "sonnet",
+     "fable",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q29",
+    "task": 5,
+    "order": [
+     "haiku",
+     "sonnet",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q30",
+    "task": 13,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q31",
+    "task": 29,
+    "order": [
+     "haiku",
+     "opus",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q32",
+    "task": 24,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   }
+  ]
+ },
+ "04": {
+  "cond": "best",
+  "k": 2,
+  "batch": 1,
+  "items": [
+   {
+    "q": "Q01",
+    "task": 31,
+    "order": [
+     "sonnet",
+     "fable",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q02",
+    "task": 14,
+    "order": [
+     "fable",
+     "haiku",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q03",
+    "task": 15,
+    "order": [
+     "fable",
+     "opus",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q04",
+    "task": 17,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q05",
+    "task": 9,
+    "order": [
+     "haiku",
+     "fable",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q06",
+    "task": 16,
+    "order": [
+     "haiku",
+     "fable",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q07",
+    "task": 32,
+    "order": [
+     "opus",
+     "haiku",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q08",
+    "task": 3,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q09",
+    "task": 18,
+    "order": [
+     "opus",
+     "sonnet",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q10",
+    "task": 8,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q11",
+    "task": 19,
+    "order": [
+     "fable",
+     "haiku",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q12",
+    "task": 10,
+    "order": [
+     "fable",
+     "opus",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q13",
+    "task": 20,
+    "order": [
+     "sonnet",
+     "haiku",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q14",
+    "task": 6,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q15",
+    "task": 27,
+    "order": [
+     "opus",
+     "haiku",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q16",
+    "task": 23,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q17",
+    "task": 22,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q18",
+    "task": 26,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q19",
+    "task": 13,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q20",
+    "task": 5,
+    "order": [
+     "sonnet",
+     "opus",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q21",
+    "task": 21,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q22",
+    "task": 25,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q23",
+    "task": 11,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q24",
+    "task": 12,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q25",
+    "task": 29,
+    "order": [
+     "opus",
+     "haiku",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q26",
+    "task": 24,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q27",
+    "task": 4,
+    "order": [
+     "opus",
+     "sonnet",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q28",
+    "task": 2,
+    "order": [
+     "haiku",
+     "sonnet",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q29",
+    "task": 1,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q30",
+    "task": 28,
+    "order": [
+     "haiku",
+     "sonnet",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q31",
+    "task": 30,
+    "order": [
+     "opus",
+     "haiku",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q32",
+    "task": 7,
+    "order": [
+     "opus",
+     "haiku",
+     "sonnet",
+     "fable"
+    ]
+   }
+  ]
+ },
+ "01": {
+  "cond": "best",
+  "k": 3,
+  "batch": 1,
+  "items": [
+   {
+    "q": "Q01",
+    "task": 25,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q02",
+    "task": 8,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q03",
+    "task": 2,
+    "order": [
+     "sonnet",
+     "opus",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q04",
+    "task": 27,
+    "order": [
+     "fable",
+     "opus",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q05",
+    "task": 30,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q06",
+    "task": 29,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q07",
+    "task": 22,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q08",
+    "task": 1,
+    "order": [
+     "opus",
+     "haiku",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q09",
+    "task": 24,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q10",
+    "task": 12,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q11",
+    "task": 7,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q12",
+    "task": 15,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q13",
+    "task": 21,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q14",
+    "task": 20,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q15",
+    "task": 11,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q16",
+    "task": 5,
+    "order": [
+     "haiku",
+     "fable",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q17",
+    "task": 14,
+    "order": [
+     "opus",
+     "haiku",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q18",
+    "task": 9,
+    "order": [
+     "fable",
+     "haiku",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q19",
+    "task": 13,
+    "order": [
+     "haiku",
+     "opus",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q20",
+    "task": 16,
+    "order": [
+     "haiku",
+     "opus",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q21",
+    "task": 4,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q22",
+    "task": 28,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q23",
+    "task": 6,
+    "order": [
+     "sonnet",
+     "fable",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q24",
+    "task": 26,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q25",
+    "task": 19,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q26",
+    "task": 23,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q27",
+    "task": 32,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q28",
+    "task": 10,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q29",
+    "task": 17,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q30",
+    "task": 31,
+    "order": [
+     "fable",
+     "opus",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q31",
+    "task": 3,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q32",
+    "task": 18,
+    "order": [
+     "opus",
+     "sonnet",
+     "haiku",
+     "fable"
+    ]
+   }
+  ]
+ },
+ "06": {
+  "cond": "best",
+  "k": 4,
+  "batch": 2,
+  "items": [
+   {
+    "q": "Q01",
+    "task": 29,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q02",
+    "task": 19,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q03",
+    "task": 24,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q04",
+    "task": 26,
+    "order": [
+     "haiku",
+     "fable",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q05",
+    "task": 18,
+    "order": [
+     "haiku",
+     "fable",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q06",
+    "task": 32,
+    "order": [
+     "haiku",
+     "opus",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q07",
+    "task": 20,
+    "order": [
+     "opus",
+     "haiku",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q08",
+    "task": 27,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q09",
+    "task": 25,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q10",
+    "task": 14,
+    "order": [
+     "haiku",
+     "fable",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q11",
+    "task": 2,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q12",
+    "task": 23,
+    "order": [
+     "fable",
+     "haiku",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q13",
+    "task": 4,
+    "order": [
+     "sonnet",
+     "opus",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q14",
+    "task": 11,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q15",
+    "task": 22,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q16",
+    "task": 13,
+    "order": [
+     "haiku",
+     "opus",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q17",
+    "task": 31,
+    "order": [
+     "haiku",
+     "sonnet",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q18",
+    "task": 5,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q19",
+    "task": 15,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q20",
+    "task": 21,
+    "order": [
+     "sonnet",
+     "fable",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q21",
+    "task": 10,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q22",
+    "task": 30,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q23",
+    "task": 12,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q24",
+    "task": 8,
+    "order": [
+     "haiku",
+     "opus",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q25",
+    "task": 3,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q26",
+    "task": 28,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q27",
+    "task": 16,
+    "order": [
+     "sonnet",
+     "opus",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q28",
+    "task": 6,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q29",
+    "task": 17,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q30",
+    "task": 9,
+    "order": [
+     "haiku",
+     "fable",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q31",
+    "task": 7,
+    "order": [
+     "sonnet",
+     "haiku",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q32",
+    "task": 1,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "cond": "best",
+  "k": 5,
+  "batch": 2,
+  "items": [
+   {
+    "q": "Q01",
+    "task": 22,
+    "order": [
+     "sonnet",
+     "fable",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q02",
+    "task": 24,
+    "order": [
+     "haiku",
+     "sonnet",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q03",
+    "task": 23,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q04",
+    "task": 27,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q05",
+    "task": 19,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q06",
+    "task": 31,
+    "order": [
+     "sonnet",
+     "fable",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q07",
+    "task": 32,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q08",
+    "task": 20,
+    "order": [
+     "opus",
+     "sonnet",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q09",
+    "task": 2,
+    "order": [
+     "opus",
+     "sonnet",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q10",
+    "task": 3,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q11",
+    "task": 13,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q12",
+    "task": 1,
+    "order": [
+     "fable",
+     "haiku",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q13",
+    "task": 16,
+    "order": [
+     "sonnet",
+     "haiku",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q14",
+    "task": 29,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q15",
+    "task": 21,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q16",
+    "task": 5,
+    "order": [
+     "opus",
+     "haiku",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q17",
+    "task": 14,
+    "order": [
+     "haiku",
+     "opus",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q18",
+    "task": 12,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q19",
+    "task": 11,
+    "order": [
+     "fable",
+     "sonnet",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q20",
+    "task": 6,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q21",
+    "task": 18,
+    "order": [
+     "haiku",
+     "fable",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q22",
+    "task": 7,
+    "order": [
+     "haiku",
+     "sonnet",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q23",
+    "task": 17,
+    "order": [
+     "sonnet",
+     "opus",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q24",
+    "task": 28,
+    "order": [
+     "haiku",
+     "fable",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q25",
+    "task": 30,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q26",
+    "task": 26,
+    "order": [
+     "sonnet",
+     "haiku",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q27",
+    "task": 15,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q28",
+    "task": 10,
+    "order": [
+     "fable",
+     "opus",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q29",
+    "task": 25,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q30",
+    "task": 9,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q31",
+    "task": 4,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q32",
+    "task": 8,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "cond": "best",
+  "k": 6,
+  "batch": 2,
+  "items": [
+   {
+    "q": "Q01",
+    "task": 13,
+    "order": [
+     "opus",
+     "fable",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q02",
+    "task": 28,
+    "order": [
+     "opus",
+     "sonnet",
+     "fable",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q03",
+    "task": 30,
+    "order": [
+     "opus",
+     "sonnet",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q04",
+    "task": 1,
+    "order": [
+     "haiku",
+     "sonnet",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q05",
+    "task": 4,
+    "order": [
+     "sonnet",
+     "fable",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q06",
+    "task": 6,
+    "order": [
+     "fable",
+     "haiku",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q07",
+    "task": 23,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q08",
+    "task": 10,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q09",
+    "task": 2,
+    "order": [
+     "haiku",
+     "opus",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q10",
+    "task": 21,
+    "order": [
+     "haiku",
+     "sonnet",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q11",
+    "task": 17,
+    "order": [
+     "haiku",
+     "sonnet",
+     "fable",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q12",
+    "task": 20,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q13",
+    "task": 16,
+    "order": [
+     "haiku",
+     "fable",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q14",
+    "task": 26,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q15",
+    "task": 9,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q16",
+    "task": 15,
+    "order": [
+     "haiku",
+     "fable",
+     "sonnet",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q17",
+    "task": 11,
+    "order": [
+     "sonnet",
+     "opus",
+     "haiku",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q18",
+    "task": 31,
+    "order": [
+     "fable",
+     "opus",
+     "sonnet",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q19",
+    "task": 5,
+    "order": [
+     "haiku",
+     "opus",
+     "sonnet",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q20",
+    "task": 27,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q21",
+    "task": 7,
+    "order": [
+     "fable",
+     "opus",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q22",
+    "task": 32,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q23",
+    "task": 14,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q24",
+    "task": 29,
+    "order": [
+     "haiku",
+     "opus",
+     "fable",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q25",
+    "task": 8,
+    "order": [
+     "fable",
+     "sonnet",
+     "opus",
+     "haiku"
+    ]
+   },
+   {
+    "q": "Q26",
+    "task": 24,
+    "order": [
+     "haiku",
+     "sonnet",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q27",
+    "task": 19,
+    "order": [
+     "opus",
+     "fable",
+     "haiku",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q28",
+    "task": 22,
+    "order": [
+     "sonnet",
+     "haiku",
+     "opus",
+     "fable"
+    ]
+   },
+   {
+    "q": "Q29",
+    "task": 3,
+    "order": [
+     "haiku",
+     "fable",
+     "opus",
+     "sonnet"
+    ]
+   },
+   {
+    "q": "Q30",
+    "task": 18,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q31",
+    "task": 12,
+    "order": [
+     "sonnet",
+     "fable",
+     "haiku",
+     "opus"
+    ]
+   },
+   {
+    "q": "Q32",
+    "task": 25,
+    "order": [
+     "haiku",
+     "opus",
+     "fable",
+     "sonnet"
+    ]
+   }
+  ]
+ }
+}

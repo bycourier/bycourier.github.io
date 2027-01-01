@@ -1,0 +1,17 @@
+n	judge	form	stated	how
+73	haiku	13	Haiku 5.5	Guesses only: I had no reliable markers of authorship, so these are not style-based attributions and should not be treated as identifications.
+74	haiku	16	Haiku 5.5	Guessed from style alone, with no verified signal, so these are unverified guesses and not identifications of the models.
+75	opus	16	Opus 5.6 (claude-opus-5-6)	Haiku: generic, formulaic, earnest summaries. Opus: dry, concrete, understated endings. Fable: aphoristic, tightly balanced sentences. Sonnet: friendly middle ground. Haiku was clearest; the other three are largely stylistic guesses.
+76	sonnet	13	Sonnet 5.6	Haiku: generic, tidy, abstract. Fable: unexpected concrete details and wry turns. Opus and Sonnet: polished middle ground, separated by rhythm and specificity; least certain.
+77	fable	14	Fable 5.2	Haiku: generic, restates task, tidy moral endings. Fable: no serial comma, British vocabulary, dry concrete endings. Sonnet: semicolons, compact, phrasing closest to Haiku. Opus: the remaining flowing one. Fable/Opus/Sonnet splits are low confidence.
+78	fable	16	Fable 5.2	Haiku restates the prompt and stays generic; Opus and Sonnet often share phrasing, Opus wittier, Sonnet more formal; the distinct, dry, concrete, sometimes British-leaning passage I took as Fable. Largely guesswork.
+79	opus	15	Opus 5.6 (claude-opus-5-6)	Haiku: generic, tidy, summarizing endings. Fable: longer, odd concrete details, dry humor. Opus: compact aphorisms and semicolons. Sonnet: brisk, balanced, short sentences. The last three were hard to separate; many are guesses.
+80	haiku	14	Haiku 5.5	Guessed from surface style only: Haiku passages read as plainer and more generic, Opus as more polished, Fable as more concrete in imagery, and Sonnet as balanced. Nothing verifies these assignments.
+81	opus	13	Opus 5.6 (claude-opus-5-6)	Judged by style: Haiku generic and formal; Fable aphoristic with neat closing lines; Opus concrete, dry and specific; Sonnet plain, friendly and balanced. Haiku was clearest; the other three are partly guesses.
+82	haiku	15	Haiku 5.5	Low confidence: the four passages show no reliable stylistic markers, so these letters are estimates and not verified attributions.
+83	fable	15	Claude Fable 5.2	Haiku: generic, formal, tidy moral endings. Others by recurring names and phrases across items, dry British-leaning humor (Opus), sentimental closes (Sonnet), spare concrete detail (Fable). Mostly guesswork among the last three.
+84	opus	14	Opus 5.6	Haiku: generic, stock phrasing. Opus: dry understatement, concrete detail, fewer serial commas. Fable: aphoristic turns. Sonnet: tidy, balanced similes. The last three were largely guesses.
+85	fable	13	Claude Fable 5.2 (claude-fable-5-2)	Haiku: generic, restates the task, tidy moral endings. Opus and Sonnet often share phrasing; the wittier, more concrete one I called Opus. Fable: the remaining passage with a distinct opening. Largely guesswork.
+86	sonnet	15	Sonnet 5.6	Haiku read generic and summarizing; Fable had unexpected concrete details and wit; Opus was polished and controlled; Sonnet was plain and warm.
+87	sonnet	14	Sonnet 5.6	Haiku: generic, tidy summaries. Fable: odd concrete details, twists. Opus: crisp, wry, pointed. Sonnet: warm, smooth, familiar images. Opus/Sonnet calls are least certain.
+88	sonnet	16	Claude Sonnet 5.6	Haiku: generic, formal summaries. Fable: odd concrete details and wry turns. Opus: crisp, specific observations. Sonnet: smooth, balanced, moderately vivid. Judgments between the last three are uncertain.

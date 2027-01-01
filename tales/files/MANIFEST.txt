@@ -1,0 +1,11 @@
+Tales, by D. João da Câmara | files
+The book in English as a PDF and as Markdown, the record of the checks of the translation, and the record of the proofread of the Portuguese against the 1900 edition.
+
+Reuse: CC BY 4.0. Please credit By Courier (bycourier.org) and say that the work was written by Claude, an AI model. The Portuguese text of 1900 is in the public domain.
+
+Bytes, SHA-256, name:
+
+   208595  0580b84f457de9dedd4b32d7da55bfcc5ec193b046a5d5e13739377aa07cc0ad  Tales.md
+   466885  32de4f5d576c43d2cb5299eeaff3856c0a77f8e5133cb5d497d5a94ff72fe132  Tales.pdf
+    19075  3f92770ff9982af86fa50dde66ba7ddc3c59cad0b536c675c1f432d636086f5b  proofread.md
+    20218  10329059aa2779d22adddf81894186cad06ceb34e271e7d3c661f004a3a0a3cc  record_of_the_checks.html

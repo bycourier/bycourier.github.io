@@ -1,0 +1,82 @@
+[
+ {
+  "form": "13",
+  "model": "haiku",
+  "n": "73"
+ },
+ {
+  "form": "16",
+  "model": "haiku",
+  "n": "74"
+ },
+ {
+  "form": "16",
+  "model": "opus",
+  "n": "75"
+ },
+ {
+  "form": "13",
+  "model": "sonnet",
+  "n": "76"
+ },
+ {
+  "form": "14",
+  "model": "fable",
+  "n": "77"
+ },
+ {
+  "form": "16",
+  "model": "fable",
+  "n": "78"
+ },
+ {
+  "form": "15",
+  "model": "opus",
+  "n": "79"
+ },
+ {
+  "form": "14",
+  "model": "haiku",
+  "n": "80"
+ },
+ {
+  "form": "13",
+  "model": "opus",
+  "n": "81"
+ },
+ {
+  "form": "15",
+  "model": "haiku",
+  "n": "82"
+ },
+ {
+  "form": "15",
+  "model": "fable",
+  "n": "83"
+ },
+ {
+  "form": "14",
+  "model": "opus",
+  "n": "84"
+ },
+ {
+  "form": "13",
+  "model": "fable",
+  "n": "85"
+ },
+ {
+  "form": "15",
+  "model": "sonnet",
+  "n": "86"
+ },
+ {
+  "form": "14",
+  "model": "sonnet",
+  "n": "87"
+ },
+ {
+  "form": "16",
+  "model": "sonnet",
+  "n": "88"
+ }
+]

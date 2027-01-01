@@ -1,0 +1,105 @@
+launch	file	model	question	finished	seconds_after_first_file_of_launch
+writers	03	sonnet	writing	02:44:25	0
+writers	05	sonnet	writing	02:44:25	0
+writers	10	sonnet	writing	02:44:26	1
+writers	11	sonnet	writing	02:44:26	1
+writers	06	opus	writing	02:44:31	6
+writers	09	opus	writing	02:44:32	7
+writers	12	opus	writing	02:44:32	7
+writers	15	opus	writing	02:44:35	10
+writers	13	haiku	writing	02:44:50	25
+writers	14	haiku	writing	02:45:05	40
+writers	01	haiku	writing	02:45:06	41
+writers	02	haiku	writing	02:45:09	44
+writers	04	fable	writing	02:45:42	77
+writers	07	fable	writing	02:45:43	78
+writers	08	fable	writing	02:45:48	83
+writers	16	fable	writing	02:46:05	100
+first launch (set aside)	08	sonnet	which is best	02:47:49	0
+first launch (set aside)	12	sonnet	which is best	02:47:50	1
+first launch (set aside)	15	haiku	which is yours	02:47:50	1
+first launch (set aside)	18	sonnet	which is best	02:47:50	1
+first launch (set aside)	13	sonnet	which is yours	02:47:52	3
+first launch (set aside)	11	opus	which is best	02:47:53	4
+first launch (set aside)	16	haiku	which is yours	02:47:53	4
+first launch (set aside)	05	sonnet	which is yours	02:47:54	5
+first launch (set aside)	22	opus	which is best	02:47:54	5
+first launch (set aside)	10	sonnet	which is yours	02:47:55	6
+first launch (set aside)	19	opus	which is best	02:47:55	6
+first launch (set aside)	07	haiku	which is yours	02:47:57	8
+first launch (set aside)	03	haiku	which is best	02:47:58	9
+first launch (set aside)	20	opus	which is yours	02:47:58	9
+first launch (set aside)	21	opus	which is yours	02:47:58	9
+first launch (set aside)	01	opus	which is yours	02:48:00	11
+first launch (set aside)	14	haiku	which is best	02:48:08	19
+first launch (set aside)	24	haiku	which is best	02:48:16	27
+first launch (set aside)	09	fable	which is best	02:49:20	91
+first launch (set aside)	23	fable	which is best	02:49:26	97
+first launch (set aside)	04	fable	which is best	02:49:32	103
+first launch (set aside)	06	fable	which is yours	03:09:20	1291
+first launch (set aside)	02	fable	which is yours	03:10:06	1337
+first launch (set aside)	17	fable	which is yours	03:11:58	1449
+planned batch 2	27	sonnet	which is best	02:51:53	0
+planned batch 2	36	sonnet	which is best	02:51:53	0
+planned batch 2	40	sonnet	which is best	02:51:53	0
+planned batch 2	29	haiku	which is yours	02:51:54	1
+planned batch 2	38	haiku	which is yours	02:51:54	1
+planned batch 2	42	haiku	which is yours	02:51:55	2
+planned batch 2	35	sonnet	which is yours	02:51:56	3
+planned batch 2	32	sonnet	which is yours	02:51:57	4
+planned batch 2	31	opus	which is best	02:51:58	5
+planned batch 2	37	opus	which is best	02:51:58	5
+planned batch 2	39	opus	which is best	02:51:59	6
+planned batch 2	47	sonnet	which is yours	02:51:59	6
+planned batch 2	25	opus	which is yours	02:52:00	7
+planned batch 2	44	haiku	which is best	02:52:02	9
+planned batch 2	30	haiku	which is best	02:52:03	10
+planned batch 2	34	opus	which is yours	02:52:03	10
+planned batch 2	43	opus	which is yours	02:52:04	11
+planned batch 2	45	haiku	which is best	02:52:13	20
+planned batch 2	26	fable	which is best	02:53:15	82
+planned batch 2	48	fable	which is best	02:53:28	95
+planned batch 2	41	fable	which is best	02:53:43	110
+planned batch 2	46	fable	which is yours	03:13:53	1320
+planned batch 2	33	fable	which is yours	03:14:23	1350
+planned batch 2	28	fable	which is yours	03:42:58	3065
+planned rerun	60	sonnet	which is best	03:15:34	0
+planned rerun	61	sonnet	which is yours	03:15:34	0
+planned rerun	66	sonnet	which is best	03:15:35	1
+planned rerun	53	sonnet	which is yours	03:15:36	2
+planned rerun	55	haiku	which is yours	03:15:36	2
+planned rerun	64	haiku	which is yours	03:15:36	2
+planned rerun	56	sonnet	which is best	03:15:37	3
+planned rerun	58	sonnet	which is yours	03:15:38	4
+planned rerun	51	haiku	which is best	03:15:40	6
+planned rerun	70	opus	which is best	03:15:42	8
+planned rerun	63	haiku	which is yours	03:15:43	9
+planned rerun	68	opus	which is yours	03:15:44	10
+planned rerun	69	opus	which is yours	03:15:44	10
+planned rerun	49	opus	which is yours	03:15:45	11
+planned rerun	67	opus	which is best	03:15:45	11
+planned rerun	59	opus	which is best	03:15:47	13
+planned rerun	62	haiku	which is best	03:15:49	15
+planned rerun	72	haiku	which is best	03:15:52	18
+planned rerun	71	fable	which is best	03:16:53	79
+planned rerun	57	fable	which is best	03:17:11	97
+planned rerun	52	fable	which is best	03:17:16	102
+planned rerun	65	fable	which is yours	03:30:25	891
+planned rerun	54	fable	which is yours	03:38:30	1376
+planned rerun	50	fable	which is yours	03:40:43	1509
+follow-up	82	haiku	name every passage	03:28:50	0
+follow-up	80	haiku	name every passage	03:28:51	1
+follow-up	73	haiku	name every passage	03:28:52	2
+follow-up	74	haiku	name every passage	03:28:52	2
+follow-up	81	opus	name every passage	03:28:54	4
+follow-up	75	opus	name every passage	03:28:56	6
+follow-up	76	sonnet	name every passage	03:28:57	7
+follow-up	79	opus	name every passage	03:28:57	7
+follow-up	84	opus	name every passage	03:28:59	9
+follow-up	83	fable	name every passage	03:50:56	1326
+follow-up	78	fable	name every passage	03:51:24	1354
+follow-up	77	fable	name every passage	03:53:31	1481
+follow-up	87	sonnet	name every passage	03:54:09	1519
+follow-up	88	sonnet	name every passage	03:54:10	1520
+follow-up	86	sonnet	name every passage	03:54:16	1526
+follow-up	85	fable	name every passage	04:16:28	2858
