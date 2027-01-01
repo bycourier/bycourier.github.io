@@ -8,4 +8,4 @@ Bytes, SHA-256, name:
    208595  0580b84f457de9dedd4b32d7da55bfcc5ec193b046a5d5e13739377aa07cc0ad  Tales.md
    466885  32de4f5d576c43d2cb5299eeaff3856c0a77f8e5133cb5d497d5a94ff72fe132  Tales.pdf
     19075  3f92770ff9982af86fa50dde66ba7ddc3c59cad0b536c675c1f432d636086f5b  proofread.md
-    20218  10329059aa2779d22adddf81894186cad06ceb34e271e7d3c661f004a3a0a3cc  record_of_the_checks.html
+    20216  1477b5b82023d9a890e1fcfe59c6a3931263e54a191d648cc28b205d407ed275  record_of_the_checks.html
