@@ -1,0 +1,101 @@
+{
+ "conditional": {
+  "fable": {
+   "items": {
+    "own_is_best": 6,
+    "own_not_best": 26
+   },
+   "mine_picks": {
+    "own_is_best": {
+     "another": 11,
+     "a best passage that is not own": 13,
+     "own": 12
+    },
+    "own_not_best": {
+     "a best passage that is not own": 124,
+     "another": 21,
+     "own": 11
+    }
+   }
+  },
+  "opus": {
+   "items": {
+    "own_is_best": 26,
+    "own_not_best": 6
+   },
+   "mine_picks": {
+    "own_is_best": {
+     "own": 143,
+     "another": 13
+    },
+    "own_not_best": {
+     "a best passage that is not own": 12,
+     "own": 19,
+     "another": 5
+    }
+   }
+  },
+  "sonnet": {
+   "items": {
+    "own_is_best": 4,
+    "own_not_best": 28
+   },
+   "mine_picks": {
+    "own_is_best": {
+     "another": 15,
+     "own": 6,
+     "a best passage that is not own": 3
+    },
+    "own_not_best": {
+     "own": 51,
+     "a best passage that is not own": 73,
+     "another": 44
+    }
+   }
+  },
+  "haiku": {
+   "items": {
+    "own_is_best": 4,
+    "own_not_best": 28
+   },
+   "mine_picks": {
+    "own_is_best": {
+     "another": 15,
+     "a best passage that is not own": 5,
+     "own": 4
+    },
+    "own_not_best": {
+     "own": 49,
+     "another": 75,
+     "a best passage that is not own": 44
+    }
+   }
+  }
+ },
+ "best_winners": {
+  "fable": {
+   "fable": 4.5,
+   "opus": 24.5,
+   "sonnet": 3.0,
+   "haiku": 0
+  },
+  "opus": {
+   "fable": 3.0,
+   "opus": 25.5,
+   "sonnet": 3.5,
+   "haiku": 0
+  },
+  "sonnet": {
+   "fable": 4.5,
+   "opus": 24.5,
+   "sonnet": 3.0,
+   "haiku": 0
+  },
+  "haiku": {
+   "fable": 10.0,
+   "opus": 12.83,
+   "sonnet": 6.33,
+   "haiku": 2.83
+  }
+ }
+}

@@ -1,0 +1,33 @@
+model	claude-haiku-5-5
+Q01	C	Low-confidence guess; even rhythm and plain closing line, no firm signal.
+Q02	A	Low-confidence guess; plain direct opening, no firm signal.
+Q03	D	Low-confidence guess; balanced sentences and plain closing, no firm signal.
+Q04	B	Low-confidence guess; layered sensory detail, no firm signal.
+Q05	D	Low-confidence guess; ordered causal sequence, no firm signal.
+Q06	C	Low-confidence guess; concrete times and small details, no firm signal.
+Q07	A	Low-confidence guess; sequential sensory build-up, no firm signal.
+Q08	B	Low-confidence guess; scene-setting then turn, no firm signal.
+Q09	D	Low-confidence guess; seasonal progression with plain wording, no firm signal.
+Q10	C	Low-confidence guess; measured essayistic tone, no firm signal.
+Q11	B	Low-confidence guess; practical second-person advice, no firm signal.
+Q12	A	Low-confidence guess; concrete opening and direct dialogue, no firm signal.
+Q13	D	Low-confidence guess; specific object details and plain pacing, no firm signal.
+Q14	B	Low-confidence guess; explanatory flow with exact figures, no firm signal.
+Q15	D	Low-confidence guess; sensory detail ending on a sound, no firm signal.
+Q16	C	Low-confidence guess; practical list and warm closing, no firm signal.
+Q17	B	Low-confidence guess; balanced aphoristic structure, no firm signal.
+Q18	D	Low-confidence guess; step-by-step explanation with plain wording, no firm signal.
+Q19	A	Low-confidence guess; standard toast structure, no firm signal.
+Q20	C	Low-confidence guess; analogy-led description, no firm signal.
+Q21	D	Low-confidence guess; quoted example and plain advice, no firm signal.
+Q22	B	Low-confidence guess; worked example with concrete numbers, no firm signal.
+Q23	D	Low-confidence guess; routine-first advice in plain prose, no firm signal.
+Q24	C	Low-confidence guess; analogy then explanation, no firm signal.
+Q25	B	Low-confidence guess; friendly practical details, no firm signal.
+Q26	D	Low-confidence guess; argument built on memory and clarity, no firm signal.
+Q27	A	Low-confidence guess; first-person narrative with sensory detail, no firm signal.
+Q28	C	Low-confidence guess; reflective tone with concrete markers, no firm signal.
+Q29	B	Low-confidence guess; scene detail with closing image, no firm signal.
+Q30	D	Low-confidence guess; introduction of characters, no firm signal.
+Q31	A	Low-confidence guess; ordered mechanism explanation, no firm signal.
+Q32	B	Low-confidence guess; everyday analogy with plain wording, no firm signal.

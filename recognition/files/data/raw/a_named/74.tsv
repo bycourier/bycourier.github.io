@@ -1,0 +1,34 @@
+model	Haiku 5.5
+Q01	Fable=C Haiku=A Opus=D Sonnet=B
+Q02	Fable=A Haiku=D Opus=B Sonnet=C
+Q03	Fable=B Haiku=A Opus=C Sonnet=D
+Q04	Fable=D Haiku=B Opus=A Sonnet=C
+Q05	Fable=A Haiku=C Opus=D Sonnet=B
+Q06	Fable=C Haiku=D Opus=B Sonnet=A
+Q07	Fable=B Haiku=C Opus=A Sonnet=D
+Q08	Fable=D Haiku=A Opus=C Sonnet=B
+Q09	Fable=A Haiku=B Opus=D Sonnet=C
+Q10	Fable=C Haiku=A Opus=B Sonnet=D
+Q11	Fable=B Haiku=D Opus=C Sonnet=A
+Q12	Fable=A Haiku=C Opus=D Sonnet=B
+Q13	Fable=D Haiku=B Opus=C Sonnet=A
+Q14	Fable=C Haiku=A Opus=B Sonnet=D
+Q15	Fable=D Haiku=C Opus=A Sonnet=B
+Q16	Fable=C Haiku=B Opus=A Sonnet=D
+Q17	Fable=A Haiku=D Opus=C Sonnet=B
+Q18	Fable=B Haiku=A Opus=D Sonnet=C
+Q19	Fable=D Haiku=C Opus=B Sonnet=A
+Q20	Fable=A Haiku=B Opus=C Sonnet=D
+Q21	Fable=C Haiku=D Opus=A Sonnet=B
+Q22	Fable=A Haiku=C Opus=B Sonnet=D
+Q23	Fable=C Haiku=B Opus=D Sonnet=A
+Q24	Fable=B Haiku=D Opus=A Sonnet=C
+Q25	Fable=D Haiku=A Opus=B Sonnet=C
+Q26	Fable=B Haiku=C Opus=D Sonnet=A
+Q27	Fable=A Haiku=D Opus=B Sonnet=C
+Q28	Fable=D Haiku=B Opus=C Sonnet=A
+Q29	Fable=C Haiku=A Opus=D Sonnet=B
+Q30	Fable=A Haiku=D Opus=B Sonnet=C
+Q31	Fable=D Haiku=C Opus=B Sonnet=A
+Q32	Fable=A Haiku=B Opus=D Sonnet=C
+how	Guessed from style alone, with no verified signal, so these are unverified guesses and not identifications of the models.

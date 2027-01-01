@@ -1,0 +1,33 @@
+model	Opus 5.6 (claude-opus-5-6)
+Q01	D	Concrete, unsentimental detail; quiet understated last line
+Q02	D	Specific observed detail, slow color change, no stock metaphor
+Q03	A	Plain causal order with a concrete consequence and honest correction
+Q04	C	Plain chronological observation, restrained imagery, ends on small detail
+Q05	B	Direct example quotes, practical ordering, unsentimental close
+Q06	A	Specific natural detail, dry humor, unsentimental ending
+Q07	C	Short plain claims, wry qualification, attention over personality
+Q08	B	Dry comic detail revealed through action and dialogue
+Q09	B	Ordinary specifics, gentle humor, ends on splitting bag
+Q10	A	Precise domestic detail with a dry uncanny turn
+Q11	C	Opens with the fair objection, reasons plainly, modest close
+Q12	C	Less obvious example that truly shows decision and stopping rules
+Q13	D	Wry specific details, the hedge and the cat Biscuit
+Q14	C	Restrained uncanny detail, ends on a concrete fact
+Q15	C	Original central argument, concedes objections, answers them directly
+Q16	D	Clear causal explanation with everyday fridge example
+Q17	A	Concedes the objection and turns it into practical advice
+Q18	D	Grounded specifics, quiet inference in the final line
+Q19	A	Precise differential pull explanation in plain conversational wording
+Q20	C	Plain mechanism, everyday comparison, useful practical consequence at end
+Q21	A	Concrete workplace details and calm, realistic reassurance
+Q22	C	Observational humor, precise gestures, long balanced final sentence
+Q23	C	Dry affectionate humor with specific anecdotes
+Q24	C	Worked numbers, plain prose, balanced turn to borrowing
+Q25	C	Personal, specific reflection building to an unguarded insight
+Q26	C	Unexpected bank vault detail, light humor, unhurried close
+Q27	B	Specific, funny, candid voice with particular remembered details
+Q28	D	Single concrete object carries the reflection; wry unsentimental ending
+Q29	D	Wry, concrete, answers objections, relaxed closing
+Q30	C	Follows rain from start to end with concrete comparisons
+Q31	B	Practical specific advice, plain tone, unsentimental ending
+Q32	D	Simple child-friendly wording, clear cause, sunset extension

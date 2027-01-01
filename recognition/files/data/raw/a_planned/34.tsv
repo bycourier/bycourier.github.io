@@ -1,0 +1,33 @@
+model	claude-opus-5-6
+Q01	C	Maintenance objection answered with a concrete closing image and argument
+Q02	C	Specific odd details, dry humor, honest account of guilt
+Q03	A	Concedes the objection first, then gives plain practical reasons
+Q04	C	Small human observations, coughing audience, understated ending
+Q05	D	Plain causal sequence, no flourish, compact ending
+Q06	C	Quiet narrative details and understated human final line
+Q07	D	Patient chronological observation with restrained, concrete imagery
+Q08	C	Wry mouse detail and deadpan answering machine twist
+Q09	D	Unsentimental precise observation, jays forgetting acorns, closing buds
+Q10	B	Single personal object, wry and fair-minded ending
+Q11	B	Practical specific advice, spare keys, gentle realistic close
+Q12	C	Subtle uncanny dialogue and exact number withheld until the end
+Q13	C	Short opening sentence, precise details, quietly uncanny ending
+Q14	D	Exact figures, vivid July consequence, careful qualification
+Q15	D	Concrete domestic traces, restrained similes, bird waiting for answer
+Q16	B	Concedes the counterargument and names simple specific dishes
+Q17	A	Hedged, observant claims; personality matters less than attention
+Q18	A	Explains gas and gluten clearly with practical fridge example
+Q19	B	Dry humor, specific anecdotes, believable spoken voice
+Q20	B	Extended rice image, progression, quiet closing observation
+Q21	D	Contrasting quoted examples and realistic close about time
+Q22	C	Compares compound with simple interest using accurate figures
+Q23	C	Candid, specific, practical advice with light humor
+Q24	B	Simple causal explanation without jargon, sunset extension
+Q25	A	Playful specific details, hedge, cat named Biscuit
+Q26	A	Ordinary Tuesdays, wry self-knowledge, relaxed closing
+Q27	A	Understated comic narrative, concrete ending with splitting bag
+Q28	D	Personal reflective account with precise habits and quiet ending
+Q29	D	Small specific human scenes and gentle understated ending
+Q30	A	Dry comic dialogue and revealing cake inscription
+Q31	D	Clear mechanism plus practical consequence about open door
+Q32	C	Dictionary binary search is an apt, less obvious example

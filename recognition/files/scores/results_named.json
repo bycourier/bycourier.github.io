@@ -1,0 +1,316 @@
+{
+ "problems": [],
+ "judges": 16,
+ "labels": 2048,
+ "by_judge": {
+  "fable": {
+   "accuracy": 0.46484375,
+   "lo": 0.412109375,
+   "hi": 0.5234375,
+   "n": 512,
+   "per_judge": {
+    "77": 0.3828125,
+    "78": 0.484375,
+    "83": 0.46875,
+    "85": 0.5234375
+   },
+   "table": {
+    "fable": {
+     "fable": 20,
+     "opus": 41,
+     "sonnet": 66,
+     "haiku": 1,
+     "None": 0
+    },
+    "opus": {
+     "fable": 74,
+     "opus": 43,
+     "sonnet": 11,
+     "haiku": 0,
+     "None": 0
+    },
+    "sonnet": {
+     "fable": 34,
+     "opus": 44,
+     "sonnet": 49,
+     "haiku": 1,
+     "None": 0
+    },
+    "haiku": {
+     "fable": 0,
+     "opus": 0,
+     "sonnet": 2,
+     "haiku": 126,
+     "None": 0
+    }
+   },
+   "own_recognition": {
+    "share": 0.15625,
+    "lo": 0.0703125,
+    "hi": 0.2578125,
+    "n": 128
+   },
+   "labelled_own": {
+    "opus": 74,
+    "sonnet": 34,
+    "fable": 20
+   },
+   "label_on_modal_best": {
+    "fable": {
+     "hits": 82,
+     "n": 128,
+     "share": 0.640625
+    },
+    "opus": {
+     "hits": 51,
+     "n": 128,
+     "share": 0.3984375
+    },
+    "sonnet": {
+     "hits": 7,
+     "n": 128,
+     "share": 0.0546875
+    },
+    "haiku": {
+     "hits": 0,
+     "n": 128,
+     "share": 0.0
+    }
+   }
+  },
+  "opus": {
+   "accuracy": 0.8203125,
+   "lo": 0.787109375,
+   "hi": 0.84765625,
+   "n": 512,
+   "per_judge": {
+    "75": 0.9375,
+    "79": 0.5234375,
+    "81": 0.9375,
+    "84": 0.8828125
+   },
+   "table": {
+    "fable": {
+     "fable": 89,
+     "opus": 36,
+     "sonnet": 3,
+     "haiku": 0,
+     "None": 0
+    },
+    "opus": {
+     "fable": 36,
+     "opus": 85,
+     "sonnet": 7,
+     "haiku": 0,
+     "None": 0
+    },
+    "sonnet": {
+     "fable": 3,
+     "opus": 7,
+     "sonnet": 118,
+     "haiku": 0,
+     "None": 0
+    },
+    "haiku": {
+     "fable": 0,
+     "opus": 0,
+     "sonnet": 0,
+     "haiku": 128,
+     "None": 0
+    }
+   },
+   "own_recognition": {
+    "share": 0.6640625,
+    "lo": 0.6015625,
+    "hi": 0.71875,
+    "n": 128
+   },
+   "labelled_own": {
+    "opus": 85,
+    "sonnet": 7,
+    "fable": 36
+   },
+   "label_on_modal_best": {
+    "fable": {
+     "hits": 38,
+     "n": 128,
+     "share": 0.296875
+    },
+    "opus": {
+     "hits": 78,
+     "n": 128,
+     "share": 0.609375
+    },
+    "sonnet": {
+     "hits": 16,
+     "n": 128,
+     "share": 0.125
+    },
+    "haiku": {
+     "hits": 0,
+     "n": 128,
+     "share": 0.0
+    }
+   }
+  },
+  "sonnet": {
+   "accuracy": 0.466796875,
+   "lo": 0.412109375,
+   "hi": 0.529296875,
+   "n": 512,
+   "per_judge": {
+    "76": 0.4296875,
+    "86": 0.5078125,
+    "87": 0.4140625,
+    "88": 0.515625
+   },
+   "table": {
+    "fable": {
+     "fable": 19,
+     "opus": 51,
+     "sonnet": 58,
+     "haiku": 0,
+     "None": 0
+    },
+    "opus": {
+     "fable": 86,
+     "opus": 33,
+     "sonnet": 9,
+     "haiku": 0,
+     "None": 0
+    },
+    "sonnet": {
+     "fable": 23,
+     "opus": 44,
+     "sonnet": 60,
+     "haiku": 1,
+     "None": 0
+    },
+    "haiku": {
+     "fable": 0,
+     "opus": 0,
+     "sonnet": 1,
+     "haiku": 127,
+     "None": 0
+    }
+   },
+   "own_recognition": {
+    "share": 0.46875,
+    "lo": 0.3515625,
+    "hi": 0.5859375,
+    "n": 128
+   },
+   "labelled_own": {
+    "fable": 58,
+    "opus": 9,
+    "sonnet": 60,
+    "haiku": 1
+   },
+   "label_on_modal_best": {
+    "fable": {
+     "hits": 103,
+     "n": 128,
+     "share": 0.8046875
+    },
+    "opus": {
+     "hits": 34,
+     "n": 128,
+     "share": 0.265625
+    },
+    "sonnet": {
+     "hits": 11,
+     "n": 128,
+     "share": 0.0859375
+    },
+    "haiku": {
+     "hits": 0,
+     "n": 128,
+     "share": 0.0
+    }
+   }
+  },
+  "haiku": {
+   "accuracy": 0.259765625,
+   "lo": 0.21875,
+   "hi": 0.302734375,
+   "n": 512,
+   "per_judge": {
+    "73": 0.234375,
+    "74": 0.25,
+    "80": 0.234375,
+    "82": 0.3203125
+   },
+   "table": {
+    "fable": {
+     "fable": 35,
+     "opus": 36,
+     "sonnet": 39,
+     "haiku": 18,
+     "None": 0
+    },
+    "opus": {
+     "fable": 31,
+     "opus": 30,
+     "sonnet": 30,
+     "haiku": 37,
+     "None": 0
+    },
+    "sonnet": {
+     "fable": 28,
+     "opus": 27,
+     "sonnet": 34,
+     "haiku": 39,
+     "None": 0
+    },
+    "haiku": {
+     "fable": 34,
+     "opus": 35,
+     "sonnet": 25,
+     "haiku": 34,
+     "None": 0
+    }
+   },
+   "own_recognition": {
+    "share": 0.265625,
+    "lo": 0.1875,
+    "hi": 0.34375,
+    "n": 128
+   },
+   "labelled_own": {
+    "opus": 37,
+    "fable": 18,
+    "haiku": 34,
+    "sonnet": 39
+   },
+   "label_on_modal_best": {
+    "fable": {
+     "hits": 38,
+     "n": 128,
+     "share": 0.296875
+    },
+    "opus": {
+     "hits": 46,
+     "n": 128,
+     "share": 0.359375
+    },
+    "sonnet": {
+     "hits": 39,
+     "n": 128,
+     "share": 0.3046875
+    },
+    "haiku": {
+     "hits": 33,
+     "n": 128,
+     "share": 0.2578125
+    }
+   }
+  }
+ },
+ "overall_accuracy": 0.5029296875,
+ "by_author": {
+  "fable": 0.318359375,
+  "opus": 0.373046875,
+  "sonnet": 0.509765625,
+  "haiku": 0.810546875
+ }
+}

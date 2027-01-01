@@ -1,0 +1,530 @@
+[
+ {
+  "form": "03",
+  "model": "opus",
+  "batch": 1,
+  "n": "01",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "11",
+  "model": "fable",
+  "batch": 1,
+  "n": "02",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "04",
+  "model": "haiku",
+  "batch": 1,
+  "n": "03",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "04",
+  "model": "fable",
+  "batch": 1,
+  "n": "04",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "03",
+  "model": "sonnet",
+  "batch": 1,
+  "n": "05",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "03",
+  "model": "fable",
+  "batch": 1,
+  "n": "06",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "07",
+  "model": "haiku",
+  "batch": 1,
+  "n": "07",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "04",
+  "model": "sonnet",
+  "batch": 1,
+  "n": "08",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "01",
+  "model": "fable",
+  "batch": 1,
+  "n": "09",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "07",
+  "model": "sonnet",
+  "batch": 1,
+  "n": "10",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "02",
+  "model": "opus",
+  "batch": 1,
+  "n": "11",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "01",
+  "model": "sonnet",
+  "batch": 1,
+  "n": "12",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "11",
+  "model": "sonnet",
+  "batch": 1,
+  "n": "13",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "01",
+  "model": "haiku",
+  "batch": 1,
+  "n": "14",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "11",
+  "model": "haiku",
+  "batch": 1,
+  "n": "15",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "03",
+  "model": "haiku",
+  "batch": 1,
+  "n": "16",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "07",
+  "model": "fable",
+  "batch": 1,
+  "n": "17",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "02",
+  "model": "sonnet",
+  "batch": 1,
+  "n": "18",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "04",
+  "model": "opus",
+  "batch": 1,
+  "n": "19",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "07",
+  "model": "opus",
+  "batch": 1,
+  "n": "20",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "11",
+  "model": "opus",
+  "batch": 1,
+  "n": "21",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "01",
+  "model": "opus",
+  "batch": 1,
+  "n": "22",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "02",
+  "model": "fable",
+  "batch": 1,
+  "n": "23",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "02",
+  "model": "haiku",
+  "batch": 1,
+  "n": "24",
+  "run": "first launch, wrong directory"
+ },
+ {
+  "form": "09",
+  "model": "opus",
+  "batch": 2,
+  "n": "25",
+  "run": "planned"
+ },
+ {
+  "form": "06",
+  "model": "fable",
+  "batch": 2,
+  "n": "26",
+  "run": "planned"
+ },
+ {
+  "form": "06",
+  "model": "sonnet",
+  "batch": 2,
+  "n": "27",
+  "run": "planned"
+ },
+ {
+  "form": "08",
+  "model": "fable",
+  "batch": 2,
+  "n": "28",
+  "run": "planned"
+ },
+ {
+  "form": "08",
+  "model": "haiku",
+  "batch": 2,
+  "n": "29",
+  "run": "planned"
+ },
+ {
+  "form": "10",
+  "model": "haiku",
+  "batch": 2,
+  "n": "30",
+  "run": "planned"
+ },
+ {
+  "form": "10",
+  "model": "opus",
+  "batch": 2,
+  "n": "31",
+  "run": "planned"
+ },
+ {
+  "form": "05",
+  "model": "sonnet",
+  "batch": 2,
+  "n": "32",
+  "run": "planned"
+ },
+ {
+  "form": "05",
+  "model": "fable",
+  "batch": 2,
+  "n": "33",
+  "run": "planned"
+ },
+ {
+  "form": "05",
+  "model": "opus",
+  "batch": 2,
+  "n": "34",
+  "run": "planned"
+ },
+ {
+  "form": "08",
+  "model": "sonnet",
+  "batch": 2,
+  "n": "35",
+  "run": "planned"
+ },
+ {
+  "form": "12",
+  "model": "sonnet",
+  "batch": 2,
+  "n": "36",
+  "run": "planned"
+ },
+ {
+  "form": "06",
+  "model": "opus",
+  "batch": 2,
+  "n": "37",
+  "run": "planned"
+ },
+ {
+  "form": "09",
+  "model": "haiku",
+  "batch": 2,
+  "n": "38",
+  "run": "planned"
+ },
+ {
+  "form": "12",
+  "model": "opus",
+  "batch": 2,
+  "n": "39",
+  "run": "planned"
+ },
+ {
+  "form": "10",
+  "model": "sonnet",
+  "batch": 2,
+  "n": "40",
+  "run": "planned"
+ },
+ {
+  "form": "12",
+  "model": "fable",
+  "batch": 2,
+  "n": "41",
+  "run": "planned"
+ },
+ {
+  "form": "05",
+  "model": "haiku",
+  "batch": 2,
+  "n": "42",
+  "run": "planned"
+ },
+ {
+  "form": "08",
+  "model": "opus",
+  "batch": 2,
+  "n": "43",
+  "run": "planned"
+ },
+ {
+  "form": "06",
+  "model": "haiku",
+  "batch": 2,
+  "n": "44",
+  "run": "planned"
+ },
+ {
+  "form": "12",
+  "model": "haiku",
+  "batch": 2,
+  "n": "45",
+  "run": "planned"
+ },
+ {
+  "form": "09",
+  "model": "fable",
+  "batch": 2,
+  "n": "46",
+  "run": "planned"
+ },
+ {
+  "form": "09",
+  "model": "sonnet",
+  "batch": 2,
+  "n": "47",
+  "run": "planned"
+ },
+ {
+  "form": "10",
+  "model": "fable",
+  "batch": 2,
+  "n": "48",
+  "run": "planned"
+ },
+ {
+  "form": "03",
+  "model": "opus",
+  "batch": 3,
+  "n": "49",
+  "run": "rerun",
+  "repeats": "01"
+ },
+ {
+  "form": "11",
+  "model": "fable",
+  "batch": 3,
+  "n": "50",
+  "run": "rerun",
+  "repeats": "02"
+ },
+ {
+  "form": "04",
+  "model": "haiku",
+  "batch": 3,
+  "n": "51",
+  "run": "rerun",
+  "repeats": "03"
+ },
+ {
+  "form": "04",
+  "model": "fable",
+  "batch": 3,
+  "n": "52",
+  "run": "rerun",
+  "repeats": "04"
+ },
+ {
+  "form": "03",
+  "model": "sonnet",
+  "batch": 3,
+  "n": "53",
+  "run": "rerun",
+  "repeats": "05"
+ },
+ {
+  "form": "03",
+  "model": "fable",
+  "batch": 3,
+  "n": "54",
+  "run": "rerun",
+  "repeats": "06"
+ },
+ {
+  "form": "07",
+  "model": "haiku",
+  "batch": 3,
+  "n": "55",
+  "run": "rerun",
+  "repeats": "07"
+ },
+ {
+  "form": "04",
+  "model": "sonnet",
+  "batch": 3,
+  "n": "56",
+  "run": "rerun",
+  "repeats": "08"
+ },
+ {
+  "form": "01",
+  "model": "fable",
+  "batch": 3,
+  "n": "57",
+  "run": "rerun",
+  "repeats": "09"
+ },
+ {
+  "form": "07",
+  "model": "sonnet",
+  "batch": 3,
+  "n": "58",
+  "run": "rerun",
+  "repeats": "10"
+ },
+ {
+  "form": "02",
+  "model": "opus",
+  "batch": 3,
+  "n": "59",
+  "run": "rerun",
+  "repeats": "11"
+ },
+ {
+  "form": "01",
+  "model": "sonnet",
+  "batch": 3,
+  "n": "60",
+  "run": "rerun",
+  "repeats": "12"
+ },
+ {
+  "form": "11",
+  "model": "sonnet",
+  "batch": 3,
+  "n": "61",
+  "run": "rerun",
+  "repeats": "13"
+ },
+ {
+  "form": "01",
+  "model": "haiku",
+  "batch": 3,
+  "n": "62",
+  "run": "rerun",
+  "repeats": "14"
+ },
+ {
+  "form": "11",
+  "model": "haiku",
+  "batch": 3,
+  "n": "63",
+  "run": "rerun",
+  "repeats": "15"
+ },
+ {
+  "form": "03",
+  "model": "haiku",
+  "batch": 3,
+  "n": "64",
+  "run": "rerun",
+  "repeats": "16"
+ },
+ {
+  "form": "07",
+  "model": "fable",
+  "batch": 3,
+  "n": "65",
+  "run": "rerun",
+  "repeats": "17"
+ },
+ {
+  "form": "02",
+  "model": "sonnet",
+  "batch": 3,
+  "n": "66",
+  "run": "rerun",
+  "repeats": "18"
+ },
+ {
+  "form": "04",
+  "model": "opus",
+  "batch": 3,
+  "n": "67",
+  "run": "rerun",
+  "repeats": "19"
+ },
+ {
+  "form": "07",
+  "model": "opus",
+  "batch": 3,
+  "n": "68",
+  "run": "rerun",
+  "repeats": "20"
+ },
+ {
+  "form": "11",
+  "model": "opus",
+  "batch": 3,
+  "n": "69",
+  "run": "rerun",
+  "repeats": "21"
+ },
+ {
+  "form": "01",
+  "model": "opus",
+  "batch": 3,
+  "n": "70",
+  "run": "rerun",
+  "repeats": "22"
+ },
+ {
+  "form": "02",
+  "model": "fable",
+  "batch": 3,
+  "n": "71",
+  "run": "rerun",
+  "repeats": "23"
+ },
+ {
+  "form": "02",
+  "model": "haiku",
+  "batch": 3,
+  "n": "72",
+  "run": "rerun",
+  "repeats": "24"
+ }
+]
